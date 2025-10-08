@@ -1,0 +1,25 @@
+{
+  "name": "example-protractor-project",
+  "version": "1.0.0",
+  "description": "Example Protractor test project for conversion",
+  "main": "index.js",
+  "scripts": {
+    "test": "protractor protractor.conf.js",
+    "test:chrome": "protractor protractor.conf.js --capabilities.browserName=chrome",
+    "test:firefox": "protractor protractor.conf.js --capabilities.browserName=firefox",
+    "webdriver:update": "webdriver-manager update",
+    "webdriver:start": "webdriver-manager start"
+  },
+  "keywords": ["protractor", "testing", "e2e"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "protractor": "^7.0.0",
+    "jasmine": "^3.10.0",
+    "jasmine-spec-reporter": "^7.0.0"
+  },
+  "devDependencies": {
+    "webdriver-manager": "^12.1.8"
+  }
+}
+

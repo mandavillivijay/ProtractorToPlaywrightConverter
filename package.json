@@ -1,0 +1,23 @@
+{
+  "name": "protractor-to-playwright-converter",
+  "version": "1.0.0",
+  "description": "Convert Protractor test automation projects to Playwright framework",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && node index.js",
+    "start-windows": "start-servers.bat",
+    "start-unix": "chmod +x start-servers.sh && ./start-servers.sh",
+    "test-api": "test-api.bat",
+    "kill": "taskkill /f /im node.exe"
+  },
+  "keywords": ["protractor", "playwright", "test-automation", "conversion"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
